@@ -107,7 +107,4 @@ python src/etl_pandas.py
 
 ---
 *Projeto demonstrativo com dados 100% fictícios gerados via Python/NumPy.*
-=======
-# EcoVarejoAnalytics
-Analytics Dashboard — Painel interativo para visualização e acompanhamento estratégico do desempenho anual de vendas.
->>>>>>> aec374294aff084843d434ca26e271d7b0c5bcb1
+
