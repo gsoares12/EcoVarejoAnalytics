@@ -1,0 +1,16 @@
+id_produto,nome_produto,categoria,preco_unitario,custo_unitario
+1,Fone Bluetooth Pro,Eletrônicos,"R$ 249,90","R$ 128,00"
+2,Smartwatch Fit S2,Eletrônicos,"499,00",265.0
+3,Caixa de Som Portátil,Eletrônicos,"R$ 189,90",95.0
+4,Cadeira Ergonômica Mesh,Casa & Escritório,"899,00","R$ 480,00"
+5,Luminária LED de Mesa,Casa & Escritório,"R$ 129,90",54.0
+6,Suporte Articulado Notebook,Casa & Escritório,"159,00",68.0
+7,Mochila Impermeável 25L,Acessórios,"R$ 199,90","R$ 82,00"
+8,Garrafa Térmica 1L,Acessórios,"99,90",39.0
+9,Kit Organizador de Cabos,Acessórios,"R$ 69,90",24.0
+10,Tênis Corrida Leve,Esporte,"349,90","R$ 175,00"
+11,Tapete Yoga Antiderrapante,Esporte,"R$ 119,90",49.0
+12,Kit Elásticos de Treino,Esporte,"89,90",32.0
+13,Cafeteira Prensa Francesa,Cozinha,"R$ 139,90","R$ 61,00"
+14,Balança Digital de Cozinha,Cozinha,"59,90",22.0
+15,Conjunto Potes Herméticos,Cozinha,"R$ 149,90",67.0

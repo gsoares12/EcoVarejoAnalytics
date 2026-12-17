@@ -1,0 +1,801 @@
+id_cliente,nome_cliente,estado,segmento,data_cadastro
+1,Cliente 0001,PR,Fidelidade,2023-07-31
+2,Cliente 0002,PR,Varejo,2024-06-01
+3,Cliente 0003,PE,Corporativo,2024-08-01
+4,Cliente 0004,RS,Fidelidade,2023-08-11
+5,Cliente 0005,SP,Varejo,2023-03-28
+6,Cliente 0006,SP,,2024-09-15
+7,Cliente 0007,PR,Fidelidade,2023-04-14
+8,Cliente 0008, mg,Fidelidade,2024-02-20
+9,Cliente 0009,SÃO PAULO,Varejo,2023-06-15
+10,Cliente 0010,Rio de Janeiro,Varejo,2023-03-30
+11,Cliente 0011,BA,Varejo,2024-06-27
+12,Cliente 0012,PE,Corporativo,2023-04-11
+13,Cliente 0013,PR,Fidelidade,2024-04-14
+14,Cliente 0014,Rio de Janeiro,Corporativo,2024-04-30
+15,Cliente 0015,SÃO PAULO,Varejo,2023-02-12
+16,Cliente 0016,Minas Gerais,Varejo,2023-05-02
+17,Cliente 0017,RJ,Fidelidade,2024-07-10
+18,Cliente 0018,PR,Varejo,2023-12-22
+19,Cliente 0019,RS,Corporativo,2023-03-26
+20,Cliente 0020,SP,Fidelidade,2024-11-25
+21,Cliente 0021,SP,Fidelidade,2023-07-05
+22,Cliente 0022,São Paulo,Varejo,2023-01-03
+23,Cliente 0023,GO,,2024-10-08
+24,Cliente 0024,Paraná,Corporativo,2023-01-12
+25,Cliente 0025,São Paulo,Fidelidade,2024-01-23
+26,Cliente 0026,GO,Varejo,2024-11-26
+27,Cliente 0027,MG,Varejo,2024-02-09
+28,Cliente 0028,MG,Varejo,2024-02-14
+29,Cliente 0029,AM,Varejo,2023-09-29
+30,Cliente 0030,SP,Fidelidade,2023-03-30
+31,Cliente 0031,São Paulo,Fidelidade,2024-02-05
+32,Cliente 0032,PR,,2024-09-20
+33,Cliente 0033,São Paulo,Varejo,2023-03-05
+34,Cliente 0034,RS,Varejo,2024-09-08
+35,Cliente 0035,São Paulo,Varejo,2023-10-18
+36,Cliente 0036,SP,Varejo,2024-01-11
+37,Cliente 0037,São Paulo,Varejo,2023-04-26
+38,Cliente 0038,MG,Varejo,2024-03-11
+39,Cliente 0039,São Paulo,Varejo,2023-05-08
+40,Cliente 0040,sp ,Fidelidade,2023-07-11
+41,Cliente 0041,DF,Varejo,2024-05-20
+42,Cliente 0042,RJ,Corporativo,2023-02-05
+43,Cliente 0043,rj,Fidelidade,2023-11-10
+44,Cliente 0044,SP,Varejo,2024-02-21
+45,Cliente 0045,rj,Corporativo,2023-04-03
+46,Cliente 0046,SÃO PAULO,Corporativo,2023-07-26
+47,Cliente 0047,Paraná,Varejo,2023-08-29
+48,Cliente 0048,São Paulo,Varejo,2024-04-09
+49,Cliente 0049,GO,Fidelidade,2024-11-14
+50,Cliente 0050,AM,Varejo,2024-08-08
+51,Cliente 0051,SP,Varejo,2023-05-13
+52,Cliente 0052,sp ,Varejo,2023-01-13
+53,Cliente 0053,sp ,Fidelidade,2023-02-06
+54,Cliente 0054,Paraná,Fidelidade,2024-02-21
+55,Cliente 0055,sp ,Fidelidade,2023-04-20
+56,Cliente 0056,DF,Fidelidade,2023-06-11
+57,Cliente 0057,BA,Varejo,2024-08-16
+58,Cliente 0058,PE,Fidelidade,2024-09-03
+59,Cliente 0059,Minas Gerais,Varejo,2024-08-10
+60,Cliente 0060,PA,Varejo,2023-06-27
+61,Cliente 0061,SP,Fidelidade,2024-03-09
+62,Cliente 0062,Rio de Janeiro,Varejo,2024-03-03
+63,Cliente 0063,RJ,Fidelidade,2023-05-10
+64,Cliente 0064,AM,Fidelidade,2024-01-23
+65,Cliente 0065,PR,Fidelidade,2024-01-03
+66,Cliente 0066,PE,Fidelidade,2023-10-05
+67,Cliente 0067,São Paulo,Fidelidade,2024-06-10
+68,Cliente 0068,PA,Varejo,2024-04-19
+69,Cliente 0069, mg,Varejo,2024-01-08
+70,Cliente 0070, mg,Varejo,2024-05-23
+71,Cliente 0071,PA,Varejo,2024-06-18
+72,Cliente 0072,Rio de Janeiro,Varejo,2024-02-01
+73,Cliente 0073,Rio de Janeiro,Corporativo,2023-07-07
+74,Cliente 0074,PR,Varejo,2024-06-14
+75,Cliente 0075,sp ,Varejo,2024-05-17
+76,Cliente 0076,RJ,Varejo,2024-11-19
+77,Cliente 0077,São Paulo,Varejo,2023-04-15
+78,Cliente 0078,sp ,Fidelidade,2023-10-21
+79,Cliente 0079,DF,Fidelidade,2024-10-08
+80,Cliente 0080,PR,Fidelidade,2023-12-27
+81,Cliente 0081,rj,Fidelidade,2024-10-21
+82,Cliente 0082,Rio de Janeiro,Varejo,2023-01-09
+83,Cliente 0083,MG,Corporativo,2023-01-25
+84,Cliente 0084,Paraná,Varejo,2024-07-11
+85,Cliente 0085,AM,Varejo,2023-09-08
+86,Cliente 0086,AM,Varejo,2023-12-31
+87,Cliente 0087,Rio de Janeiro,Fidelidade,2023-10-27
+88,Cliente 0088,RJ,Varejo,2023-10-13
+89,Cliente 0089,MG,Varejo,2024-10-19
+90,Cliente 0090,PR,Varejo,2023-03-07
+91,Cliente 0091,MG,Varejo,2024-06-24
+92,Cliente 0092,RS,Fidelidade,2024-09-14
+93,Cliente 0093,PR,Varejo,2024-04-05
+94,Cliente 0094,RJ,Varejo,2023-10-04
+95,Cliente 0095,rj,Varejo,2023-04-23
+96,Cliente 0096,rj,Fidelidade,2024-04-22
+97,Cliente 0097,SP,Varejo,2023-11-25
+98,Cliente 0098,São Paulo,Varejo,2023-04-15
+99,Cliente 0099,BA,Varejo,2023-09-09
+100,Cliente 0100,Rio de Janeiro,,2024-11-04
+101,Cliente 0101,São Paulo,Corporativo,2023-07-05
+102,Cliente 0102,PR,Fidelidade,2023-05-05
+103,Cliente 0103,BA,Varejo,2024-04-22
+104,Cliente 0104,SÃO PAULO,,2023-05-20
+105,Cliente 0105,PE,Fidelidade,2024-10-05
+106,Cliente 0106,AM,Fidelidade,2024-08-24
+107,Cliente 0107,PR,Varejo,2024-11-19
+108,Cliente 0108,RS,Varejo,2024-09-30
+109,Cliente 0109,SP,Varejo,2023-06-20
+110,Cliente 0110,AM,Corporativo,2023-05-29
+111,Cliente 0111,Rio de Janeiro,Varejo,2023-08-28
+112,Cliente 0112,AM,Varejo,2023-11-25
+113,Cliente 0113,PR,Varejo,2024-09-07
+114,Cliente 0114,SP,Fidelidade,2024-05-28
+115,Cliente 0115,SP,Varejo,2024-03-27
+116,Cliente 0116,RS,Corporativo,2024-09-06
+117,Cliente 0117,PR,Fidelidade,2024-03-28
+118,Cliente 0118,SP,Fidelidade,2023-09-23
+119,Cliente 0119,BA,Varejo,2023-10-17
+120,Cliente 0120,DF,Fidelidade,2023-12-28
+121,Cliente 0121, mg,Fidelidade,2023-03-04
+122,Cliente 0122,MG,Fidelidade,2024-06-03
+123,Cliente 0123,SP,Varejo,2024-04-01
+124,Cliente 0124,PE,Varejo,2024-05-26
+125,Cliente 0125,RJ,Varejo,2024-01-09
+126,Cliente 0126,DF,Varejo,2024-07-02
+127,Cliente 0127,rj,Varejo,2024-10-26
+128,Cliente 0128,PR,Varejo,2024-02-03
+129,Cliente 0129,SÃO PAULO,Varejo,2023-11-08
+130,Cliente 0130,São Paulo,Fidelidade,2023-03-15
+131,Cliente 0131,BA,Varejo,2024-06-29
+132,Cliente 0132, mg,Corporativo,2024-09-24
+133,Cliente 0133,Minas Gerais,Fidelidade,2024-05-04
+134,Cliente 0134,PA,Varejo,2024-08-28
+135,Cliente 0135,PA,Fidelidade,2024-08-25
+136,Cliente 0136,DF,Varejo,2024-07-12
+137,Cliente 0137,São Paulo,,2023-12-19
+138,Cliente 0138,PR,Varejo,2023-03-11
+139,Cliente 0139,DF,Fidelidade,2023-01-03
+140,Cliente 0140,rj,Varejo,2023-05-24
+141,Cliente 0141,sp ,Varejo,2023-10-29
+142,Cliente 0142,PE,Varejo,2024-06-04
+143,Cliente 0143, mg,Corporativo,2023-11-16
+144,Cliente 0144,PR,Fidelidade,2023-01-17
+145,Cliente 0145,PA,Varejo,2023-05-28
+146,Cliente 0146,PR,Varejo,2024-11-16
+147,Cliente 0147,MG,Varejo,2024-11-22
+148,Cliente 0148,rj,Varejo,2023-09-22
+149,Cliente 0149,Rio de Janeiro,Varejo,2024-07-17
+150,Cliente 0150,sp ,Varejo,2024-05-18
+151,Cliente 0151,PE,Corporativo,2024-10-13
+152,Cliente 0152,DF,Corporativo,2024-09-13
+153,Cliente 0153,RJ,Varejo,2024-03-16
+154,Cliente 0154,RJ,Fidelidade,2023-10-04
+155,Cliente 0155,DF,Varejo,2024-03-14
+156,Cliente 0156,SP,Fidelidade,2023-08-12
+157,Cliente 0157,Minas Gerais,Varejo,2023-09-01
+158,Cliente 0158,MG,Fidelidade,2024-03-02
+159,Cliente 0159,RS,Fidelidade,2024-02-04
+160,Cliente 0160,São Paulo,Fidelidade,2024-02-11
+161,Cliente 0161,RS,Varejo,2023-09-27
+162,Cliente 0162,rj,Corporativo,2023-10-14
+163,Cliente 0163,Paraná,Varejo,2023-01-08
+164,Cliente 0164,SP,Varejo,2024-02-26
+165,Cliente 0165,MG,Fidelidade,2024-02-08
+166,Cliente 0166,Minas Gerais,Varejo,2024-10-16
+167,Cliente 0167,São Paulo,Corporativo,2023-12-19
+168,Cliente 0168,sp ,Corporativo,2023-11-24
+169,Cliente 0169,São Paulo,Varejo,2023-02-17
+170,Cliente 0170,rj,,2023-05-18
+171,Cliente 0171,SP,Varejo,2023-08-25
+172,Cliente 0172,AM,Varejo,2023-09-22
+173,Cliente 0173,Rio de Janeiro,Varejo,2023-09-11
+174,Cliente 0174,PE,Corporativo,2023-10-03
+175,Cliente 0175,PA,Varejo,2024-06-22
+176,Cliente 0176,SP,Varejo,2023-04-02
+177,Cliente 0177,RS,Varejo,2023-08-21
+178,Cliente 0178,DF,,2023-04-25
+179,Cliente 0179,Paraná,Corporativo,2023-08-04
+180,Cliente 0180,MG,Fidelidade,2024-04-24
+181,Cliente 0181,MG,Corporativo,2023-02-02
+182,Cliente 0182,SP,Corporativo,2023-08-26
+183,Cliente 0183,Minas Gerais,Varejo,2023-01-17
+184,Cliente 0184,PA,Varejo,2024-10-30
+185,Cliente 0185,AM,Fidelidade,2024-05-24
+186,Cliente 0186,SP,Fidelidade,2023-06-20
+187,Cliente 0187,RS,Varejo,2023-05-19
+188,Cliente 0188,RJ,Varejo,2023-03-11
+189,Cliente 0189,GO,Fidelidade,2023-11-28
+190,Cliente 0190,SP,Varejo,2024-06-11
+191,Cliente 0191,AM,Corporativo,2024-02-13
+192,Cliente 0192,DF,Varejo,2024-09-08
+193,Cliente 0193,sp ,Varejo,2023-08-29
+194,Cliente 0194,SP,Corporativo,2023-07-14
+195,Cliente 0195,DF,Varejo,2023-12-01
+196,Cliente 0196,sp ,Varejo,2023-05-22
+197,Cliente 0197,Minas Gerais,Fidelidade,2024-11-13
+198,Cliente 0198,GO,Corporativo,2023-05-11
+199,Cliente 0199,PR,Varejo,2023-12-02
+200,Cliente 0200,Rio de Janeiro,Varejo,2024-01-01
+201,Cliente 0201,MG,Fidelidade,2023-02-09
+202,Cliente 0202,SP,,2023-11-24
+203,Cliente 0203,PA,Varejo,2023-11-15
+204,Cliente 0204,RJ,Varejo,2023-07-01
+205,Cliente 0205,São Paulo,Varejo,2023-03-31
+206,Cliente 0206,RJ,Varejo,2023-02-01
+207,Cliente 0207,PA,Varejo,2023-01-07
+208,Cliente 0208,SP,Fidelidade,2023-12-04
+209,Cliente 0209,DF,Varejo,2023-03-04
+210,Cliente 0210,RS,Varejo,2024-11-02
+211,Cliente 0211,DF,Fidelidade,2023-06-21
+212,Cliente 0212,PA,Fidelidade,2024-04-01
+213,Cliente 0213,DF,Varejo,2024-04-16
+214,Cliente 0214,AM,Corporativo,2023-12-13
+215,Cliente 0215,sp ,Fidelidade,2024-09-10
+216,Cliente 0216,PE,Fidelidade,2023-03-19
+217,Cliente 0217,Minas Gerais,Varejo,2023-06-13
+218,Cliente 0218,Minas Gerais,Varejo,2023-06-26
+219,Cliente 0219,GO,Corporativo,2023-04-05
+220,Cliente 0220,PA,Varejo,2023-07-26
+221,Cliente 0221,RS,Varejo,2023-08-07
+222,Cliente 0222, mg,Varejo,2024-06-19
+223,Cliente 0223,MG,Fidelidade,2023-07-31
+224,Cliente 0224,Rio de Janeiro,,2024-09-05
+225,Cliente 0225,rj,Varejo,2024-06-24
+226,Cliente 0226,Rio de Janeiro,Corporativo,2024-09-23
+227,Cliente 0227,SP,Varejo,2023-03-15
+228,Cliente 0228,SP,Fidelidade,2024-11-20
+229,Cliente 0229,BA,Fidelidade,2024-03-05
+230,Cliente 0230,MG,Varejo,2024-11-18
+231,Cliente 0231,AM,Varejo,2023-09-06
+232,Cliente 0232,Paraná,Varejo,2024-10-29
+233,Cliente 0233,SP,,2024-02-17
+234,Cliente 0234,sp ,Fidelidade,2023-02-20
+235,Cliente 0235,São Paulo,Corporativo,2023-10-15
+236,Cliente 0236,PA,Corporativo,2023-04-07
+237,Cliente 0237,São Paulo,Varejo,2024-10-20
+238,Cliente 0238,Minas Gerais,Fidelidade,2023-08-02
+239,Cliente 0239,AM,Varejo,2023-06-05
+240,Cliente 0240,PA,Varejo,2024-01-23
+241,Cliente 0241,SÃO PAULO,Corporativo,2023-10-25
+242,Cliente 0242,SP,Fidelidade,2023-03-09
+243,Cliente 0243,sp ,Varejo,2024-07-25
+244,Cliente 0244,SP,Varejo,2024-08-15
+245,Cliente 0245,São Paulo,Fidelidade,2024-06-04
+246,Cliente 0246,PR,Corporativo,2024-03-07
+247,Cliente 0247,GO,Fidelidade,2023-10-09
+248,Cliente 0248,Minas Gerais,Varejo,2024-01-15
+249,Cliente 0249,Paraná,Varejo,2023-12-31
+250,Cliente 0250,São Paulo,Varejo,2023-04-26
+251,Cliente 0251,PE,Fidelidade,2023-02-27
+252,Cliente 0252,Paraná,Corporativo,2023-06-27
+253,Cliente 0253,DF,Varejo,2023-11-15
+254,Cliente 0254,AM,Varejo,2023-04-23
+255,Cliente 0255,rj,Varejo,2023-03-16
+256,Cliente 0256,SP,Fidelidade,2024-08-19
+257,Cliente 0257,São Paulo,Corporativo,2023-09-20
+258,Cliente 0258,MG,Varejo,2024-02-13
+259,Cliente 0259,AM,Varejo,2024-01-02
+260,Cliente 0260,rj,Fidelidade,2024-05-29
+261,Cliente 0261,BA,Varejo,2024-06-01
+262,Cliente 0262,Minas Gerais,Corporativo,2023-07-27
+263,Cliente 0263,São Paulo,Varejo,2024-08-16
+264,Cliente 0264,RJ,Varejo,2023-09-17
+265,Cliente 0265,RS,Corporativo,2024-08-07
+266,Cliente 0266,RS,Varejo,2023-10-11
+267,Cliente 0267,MG,Varejo,2023-03-19
+268,Cliente 0268,São Paulo,Varejo,2024-06-16
+269,Cliente 0269,BA,Varejo,2023-01-22
+270,Cliente 0270,São Paulo,Varejo,2024-06-24
+271,Cliente 0271,AM,Varejo,2023-01-31
+272,Cliente 0272,São Paulo,Varejo,2023-05-25
+273,Cliente 0273,sp ,Varejo,2024-02-27
+274,Cliente 0274, mg,Fidelidade,2024-10-21
+275,Cliente 0275,Minas Gerais,Fidelidade,2023-10-13
+276,Cliente 0276, mg,Varejo,2023-03-26
+277,Cliente 0277,MG,Varejo,2023-06-13
+278,Cliente 0278,PA,Varejo,2024-09-19
+279,Cliente 0279, mg,Corporativo,2024-05-23
+280,Cliente 0280,MG,Corporativo,2023-03-12
+281,Cliente 0281,MG,Varejo,2023-09-27
+282,Cliente 0282,SP,Varejo,2023-07-05
+283,Cliente 0283,PR,Varejo,2023-05-05
+284,Cliente 0284,São Paulo,Varejo,2024-08-15
+285,Cliente 0285,Paraná,Fidelidade,2024-03-08
+286,Cliente 0286,SP,Varejo,2023-05-06
+287,Cliente 0287,PA,Varejo,2024-03-31
+288,Cliente 0288,MG,Varejo,2023-10-17
+289,Cliente 0289,GO,Varejo,2023-02-13
+290,Cliente 0290,MG,Varejo,2023-11-11
+291,Cliente 0291,SP,Corporativo,2023-05-10
+292,Cliente 0292,PE,Varejo,2023-06-21
+293,Cliente 0293,Paraná,Corporativo,2024-09-07
+294,Cliente 0294,PE,Varejo,2024-05-12
+295,Cliente 0295,MG,Corporativo,2023-04-04
+296,Cliente 0296,Paraná,Corporativo,2024-08-18
+297,Cliente 0297,DF,,2024-02-07
+298,Cliente 0298,Paraná,Corporativo,2024-09-04
+299,Cliente 0299,rj,Fidelidade,2024-06-06
+300,Cliente 0300,RS,Fidelidade,2023-08-26
+301,Cliente 0301,RS,Fidelidade,2024-01-10
+302,Cliente 0302,PA,Varejo,2024-01-07
+303,Cliente 0303,rj,Varejo,2024-05-18
+304,Cliente 0304,MG,Varejo,2023-06-23
+305,Cliente 0305,PE,Corporativo,2023-08-22
+306,Cliente 0306, mg,Varejo,2023-06-21
+307,Cliente 0307,BA,Varejo,2023-07-27
+308,Cliente 0308,MG,Fidelidade,2023-04-23
+309,Cliente 0309,São Paulo,Varejo,2023-01-26
+310,Cliente 0310,BA,Varejo,2024-10-20
+311,Cliente 0311,sp ,Varejo,2023-02-22
+312,Cliente 0312,São Paulo,Varejo,2024-09-13
+313,Cliente 0313,Paraná,Varejo,2023-01-03
+314,Cliente 0314,BA,Varejo,2024-06-28
+315,Cliente 0315,GO,Varejo,2023-08-18
+316,Cliente 0316,SÃO PAULO,Varejo,2023-12-29
+317,Cliente 0317,sp ,Varejo,2023-07-17
+318,Cliente 0318,AM,Fidelidade,2023-12-10
+319,Cliente 0319,sp ,Varejo,2023-11-13
+320,Cliente 0320,São Paulo,,2024-01-06
+321,Cliente 0321,RJ,Corporativo,2023-10-03
+322,Cliente 0322,Minas Gerais,Varejo,2024-01-11
+323,Cliente 0323,GO,Varejo,2024-07-31
+324,Cliente 0324,BA,Varejo,2023-11-01
+325,Cliente 0325,RS,Corporativo,2023-09-10
+326,Cliente 0326,São Paulo,Fidelidade,2023-04-03
+327,Cliente 0327,rj,Corporativo,2023-09-09
+328,Cliente 0328,MG,Varejo,2023-03-29
+329,Cliente 0329,sp ,Fidelidade,2023-05-08
+330,Cliente 0330,SÃO PAULO,Varejo,2024-10-28
+331,Cliente 0331,RJ,Fidelidade,2023-03-04
+332,Cliente 0332,sp ,Varejo,2023-12-04
+333,Cliente 0333,PR,Fidelidade,2024-08-07
+334,Cliente 0334,RS,Corporativo,2024-10-29
+335,Cliente 0335,SP,Varejo,2023-04-13
+336,Cliente 0336, mg,Fidelidade,2023-04-25
+337,Cliente 0337,PE,Varejo,2023-09-18
+338,Cliente 0338,BA,Fidelidade,2024-01-24
+339,Cliente 0339,PE,Varejo,2024-11-02
+340,Cliente 0340,MG,Corporativo,2023-05-26
+341,Cliente 0341,PE,Varejo,2023-04-26
+342,Cliente 0342,SÃO PAULO,,2023-06-27
+343,Cliente 0343,rj,Corporativo,2024-09-04
+344,Cliente 0344,São Paulo,Fidelidade,2023-01-22
+345,Cliente 0345,MG,Fidelidade,2023-09-24
+346,Cliente 0346,Rio de Janeiro,Fidelidade,2023-03-25
+347,Cliente 0347,SÃO PAULO,,2023-04-20
+348,Cliente 0348,BA,Varejo,2024-10-03
+349,Cliente 0349,RJ,Fidelidade,2023-01-02
+350,Cliente 0350,SÃO PAULO,Varejo,2023-08-14
+351,Cliente 0351,sp ,Fidelidade,2024-10-02
+352,Cliente 0352,MG,Varejo,2024-03-01
+353,Cliente 0353,RJ,Fidelidade,2023-02-20
+354,Cliente 0354,rj,Fidelidade,2023-11-22
+355,Cliente 0355,SÃO PAULO,Varejo,2024-11-10
+356,Cliente 0356,BA,Varejo,2023-10-08
+357,Cliente 0357,AM,Fidelidade,2024-01-06
+358,Cliente 0358, mg,Fidelidade,2024-01-08
+359,Cliente 0359,Paraná,Varejo,2024-04-07
+360,Cliente 0360,DF,Fidelidade,2023-05-12
+361,Cliente 0361,PA,Corporativo,2024-08-10
+362,Cliente 0362,Paraná,Varejo,2024-11-23
+363,Cliente 0363,GO,Varejo,2023-04-10
+364,Cliente 0364,GO,Varejo,2024-07-26
+365,Cliente 0365,PE,Fidelidade,2024-07-25
+366,Cliente 0366,MG,Varejo,2024-06-03
+367,Cliente 0367,SP,Fidelidade,2023-09-17
+368,Cliente 0368,SP,Fidelidade,2023-11-25
+369,Cliente 0369,MG,Varejo,2024-08-10
+370,Cliente 0370, mg,Corporativo,2023-04-18
+371,Cliente 0371,Rio de Janeiro,Fidelidade,2024-08-03
+372,Cliente 0372,PR,Varejo,2024-10-06
+373,Cliente 0373,PR,Varejo,2024-04-22
+374,Cliente 0374,DF,Varejo,2023-08-27
+375,Cliente 0375,sp ,Varejo,2024-01-27
+376,Cliente 0376,São Paulo,Varejo,2023-02-05
+377,Cliente 0377,PE,Corporativo,2024-10-14
+378,Cliente 0378,DF,Varejo,2023-08-28
+379,Cliente 0379,PA,Varejo,2023-02-09
+380,Cliente 0380,DF,Fidelidade,2024-07-10
+381,Cliente 0381,GO,Fidelidade,2024-04-05
+382,Cliente 0382,RJ,Corporativo,2024-03-11
+383,Cliente 0383,Rio de Janeiro,Fidelidade,2023-02-07
+384,Cliente 0384,SÃO PAULO,Varejo,2024-06-09
+385,Cliente 0385,PR,Varejo,2024-03-22
+386,Cliente 0386,AM,,2024-07-09
+387,Cliente 0387,rj,Fidelidade,2024-08-02
+388,Cliente 0388,PR,,2023-05-29
+389,Cliente 0389,RJ,Varejo,2023-05-28
+390,Cliente 0390,São Paulo,Corporativo,2024-10-08
+391,Cliente 0391,São Paulo,Fidelidade,2024-01-07
+392,Cliente 0392,SP,Varejo,2023-11-03
+393,Cliente 0393,AM,Fidelidade,2023-07-21
+394,Cliente 0394,Rio de Janeiro,Fidelidade,2024-03-23
+395,Cliente 0395,DF,Varejo,2024-06-11
+396,Cliente 0396,RS,Varejo,2023-01-02
+397,Cliente 0397,São Paulo,Corporativo,2024-01-22
+398,Cliente 0398,São Paulo,Varejo,2024-11-26
+399,Cliente 0399,PE,Varejo,2023-07-16
+400,Cliente 0400,SÃO PAULO,Varejo,2023-07-16
+401,Cliente 0401,GO,Varejo,2024-09-06
+402,Cliente 0402,sp ,Corporativo,2023-02-13
+403,Cliente 0403,RS,Fidelidade,2023-10-06
+404,Cliente 0404,PE,Varejo,2023-11-17
+405,Cliente 0405,SÃO PAULO,,2024-07-12
+406,Cliente 0406,SÃO PAULO,Corporativo,2023-04-01
+407,Cliente 0407,PA,Varejo,2023-10-31
+408,Cliente 0408,SÃO PAULO,Corporativo,2023-04-17
+409,Cliente 0409,MG,Varejo,2024-07-05
+410,Cliente 0410,MG,,2024-03-18
+411,Cliente 0411,SÃO PAULO,Fidelidade,2023-12-14
+412,Cliente 0412,BA,Fidelidade,2023-10-03
+413,Cliente 0413,BA,Varejo,2023-04-18
+414,Cliente 0414,rj,Corporativo,2024-10-07
+415,Cliente 0415,DF,Varejo,2024-03-29
+416,Cliente 0416,São Paulo,Varejo,2023-08-12
+417,Cliente 0417,SP,Varejo,2023-10-17
+418,Cliente 0418,PR,Fidelidade,2024-05-23
+419,Cliente 0419,PA,Varejo,2024-05-18
+420,Cliente 0420,SP,Corporativo,2023-11-19
+421,Cliente 0421,São Paulo,Fidelidade,2023-08-01
+422,Cliente 0422,Minas Gerais,Varejo,2024-04-06
+423,Cliente 0423,PE,Varejo,2024-04-05
+424,Cliente 0424,SP,Varejo,2024-02-24
+425,Cliente 0425,Rio de Janeiro,Fidelidade,2023-02-20
+426,Cliente 0426,BA,Corporativo,2023-11-27
+427,Cliente 0427,rj,Varejo,2024-03-05
+428,Cliente 0428,São Paulo,Corporativo,2024-10-27
+429,Cliente 0429,São Paulo,Varejo,2024-01-03
+430,Cliente 0430,Rio de Janeiro,Corporativo,2023-08-28
+431,Cliente 0431,MG,Corporativo,2024-01-25
+432,Cliente 0432,DF,Fidelidade,2023-05-05
+433,Cliente 0433,Paraná,Fidelidade,2023-03-05
+434,Cliente 0434,RS,Corporativo,2024-04-19
+435,Cliente 0435,PA,Varejo,2024-11-21
+436,Cliente 0436,Rio de Janeiro,Varejo,2024-08-15
+437,Cliente 0437,Rio de Janeiro,Varejo,2024-02-13
+438,Cliente 0438,AM,Varejo,2023-01-29
+439,Cliente 0439,SÃO PAULO,Fidelidade,2024-11-22
+440,Cliente 0440,BA,Fidelidade,2023-11-11
+441,Cliente 0441,BA,Corporativo,2023-07-22
+442,Cliente 0442,SP,Varejo,2024-09-16
+443,Cliente 0443,MG,Fidelidade,2024-06-06
+444,Cliente 0444,São Paulo,Varejo,2024-06-08
+445,Cliente 0445,São Paulo,Varejo,2023-07-14
+446,Cliente 0446,MG,Fidelidade,2024-11-25
+447,Cliente 0447,RJ,,2023-11-14
+448,Cliente 0448,PE,Fidelidade,2024-01-07
+449,Cliente 0449,GO,Varejo,2024-06-09
+450,Cliente 0450,PE,Fidelidade,2024-04-06
+451,Cliente 0451,SÃO PAULO,Varejo,2023-05-01
+452,Cliente 0452,SÃO PAULO,Corporativo,2023-07-31
+453,Cliente 0453,SÃO PAULO,Fidelidade,2023-09-10
+454,Cliente 0454,sp ,Varejo,2024-10-25
+455,Cliente 0455,AM,Varejo,2024-05-15
+456,Cliente 0456,Rio de Janeiro,Varejo,2023-09-14
+457,Cliente 0457,São Paulo,,2024-05-29
+458,Cliente 0458,DF,Varejo,2024-05-31
+459,Cliente 0459,Rio de Janeiro,Fidelidade,2023-10-03
+460,Cliente 0460,SP,Fidelidade,2023-10-10
+461,Cliente 0461,São Paulo,Fidelidade,2024-09-18
+462,Cliente 0462,Paraná,Varejo,2024-01-29
+463,Cliente 0463,PE,,2023-04-15
+464,Cliente 0464,São Paulo,Varejo,2024-05-18
+465,Cliente 0465,GO,Fidelidade,2024-02-17
+466,Cliente 0466,DF,Fidelidade,2023-12-23
+467,Cliente 0467,DF,Fidelidade,2024-05-22
+468,Cliente 0468,São Paulo,,2024-09-26
+469,Cliente 0469,SP,Varejo,2023-08-20
+470,Cliente 0470,DF,Varejo,2023-10-21
+471,Cliente 0471,RJ,Varejo,2023-05-13
+472,Cliente 0472,Paraná,Varejo,2024-03-28
+473,Cliente 0473,BA,Varejo,2023-10-09
+474,Cliente 0474,sp ,Varejo,2023-08-28
+475,Cliente 0475,PE,Varejo,2024-05-02
+476,Cliente 0476,AM,Varejo,2023-10-13
+477,Cliente 0477,BA,Varejo,2023-11-22
+478,Cliente 0478,MG,Fidelidade,2023-11-05
+479,Cliente 0479,DF,Fidelidade,2023-06-30
+480,Cliente 0480,Minas Gerais,Varejo,2023-03-30
+481,Cliente 0481,BA,Varejo,2024-08-02
+482,Cliente 0482,PE,Varejo,2023-03-06
+483,Cliente 0483,BA,Fidelidade,2023-08-16
+484,Cliente 0484,RJ,Varejo,2024-04-12
+485,Cliente 0485,sp ,Varejo,2023-04-02
+486,Cliente 0486,SÃO PAULO,Varejo,2024-04-03
+487,Cliente 0487, mg,Varejo,2024-05-28
+488,Cliente 0488, mg,Varejo,2024-04-09
+489,Cliente 0489,PR,Fidelidade,2023-08-02
+490,Cliente 0490,Rio de Janeiro,Fidelidade,2023-01-14
+491,Cliente 0491,PE,Fidelidade,2024-09-13
+492,Cliente 0492,GO,Fidelidade,2023-08-17
+493,Cliente 0493,SÃO PAULO,Fidelidade,2024-07-17
+494,Cliente 0494,BA,Varejo,2023-05-19
+495,Cliente 0495,RS,Fidelidade,2023-04-24
+496,Cliente 0496,Minas Gerais,Varejo,2024-06-28
+497,Cliente 0497,São Paulo,Varejo,2024-10-19
+498,Cliente 0498,PE,Fidelidade,2024-08-25
+499,Cliente 0499,PA,Varejo,2024-06-09
+500,Cliente 0500,BA,Varejo,2023-06-22
+501,Cliente 0501,GO,Fidelidade,2024-10-01
+502,Cliente 0502,PA,Corporativo,2024-04-12
+503,Cliente 0503,rj,Corporativo,2023-05-01
+504,Cliente 0504,Paraná,Varejo,2023-04-01
+505,Cliente 0505,MG,Varejo,2024-09-01
+506,Cliente 0506,PA,Fidelidade,2023-07-12
+507,Cliente 0507,SP,Varejo,2024-06-20
+508,Cliente 0508,Rio de Janeiro,Corporativo,2023-04-08
+509,Cliente 0509,DF,Varejo,2023-07-16
+510,Cliente 0510,RJ,Varejo,2023-07-18
+511,Cliente 0511,PE,Varejo,2023-07-16
+512,Cliente 0512,Rio de Janeiro,Corporativo,2024-04-17
+513,Cliente 0513,PA,Varejo,2024-10-02
+514,Cliente 0514,GO,Varejo,2024-09-29
+515,Cliente 0515,RJ,Varejo,2024-06-03
+516,Cliente 0516,BA,Varejo,2023-05-22
+517,Cliente 0517,RJ,Varejo,2024-11-03
+518,Cliente 0518,PR,Fidelidade,2024-01-15
+519,Cliente 0519,RS,Varejo,2024-01-18
+520,Cliente 0520,PE,Corporativo,2024-05-05
+521,Cliente 0521,SP,Corporativo,2024-06-22
+522,Cliente 0522,São Paulo,Varejo,2024-10-29
+523,Cliente 0523,RS,Varejo,2024-02-12
+524,Cliente 0524,PR,Fidelidade,2024-03-03
+525,Cliente 0525, mg,Varejo,2024-06-05
+526,Cliente 0526,SP,Varejo,2023-06-28
+527,Cliente 0527,rj,,2023-08-04
+528,Cliente 0528,DF,,2024-03-13
+529,Cliente 0529,SP,Fidelidade,2023-02-14
+530,Cliente 0530,Rio de Janeiro,Varejo,2023-08-13
+531,Cliente 0531,AM,Fidelidade,2024-05-17
+532,Cliente 0532,SP,Fidelidade,2024-11-14
+533,Cliente 0533,BA,Varejo,2023-12-30
+534,Cliente 0534,SÃO PAULO,Fidelidade,2023-10-07
+535,Cliente 0535,DF,Varejo,2023-11-05
+536,Cliente 0536,BA,Varejo,2024-04-24
+537,Cliente 0537,GO,Varejo,2024-01-17
+538,Cliente 0538,São Paulo,Varejo,2023-01-17
+539,Cliente 0539,Minas Gerais,Varejo,2024-01-13
+540,Cliente 0540,BA,Corporativo,2023-10-08
+541,Cliente 0541,SÃO PAULO,,2024-05-05
+542,Cliente 0542,SÃO PAULO,Fidelidade,2024-09-04
+543,Cliente 0543,SP,Corporativo,2024-11-04
+544,Cliente 0544,AM,,2024-03-03
+545,Cliente 0545,RS,Varejo,2023-09-11
+546,Cliente 0546,Paraná,Varejo,2023-11-07
+547,Cliente 0547,BA,Varejo,2023-05-04
+548,Cliente 0548,Minas Gerais,Varejo,2024-10-17
+549,Cliente 0549,MG,Fidelidade,2024-08-16
+550,Cliente 0550,MG,Varejo,2024-08-20
+551,Cliente 0551,Paraná,Varejo,2023-08-18
+552,Cliente 0552,São Paulo,Varejo,2023-08-14
+553,Cliente 0553,GO,Varejo,2024-08-22
+554,Cliente 0554,PE,Corporativo,2024-01-17
+555,Cliente 0555,rj,Varejo,2024-05-08
+556,Cliente 0556,PR,Varejo,2023-12-09
+557,Cliente 0557,sp ,Varejo,2023-11-06
+558,Cliente 0558,PA,Varejo,2024-03-18
+559,Cliente 0559,GO,Fidelidade,2024-07-23
+560,Cliente 0560,AM,Varejo,2023-08-22
+561,Cliente 0561,RJ,Varejo,2024-07-20
+562,Cliente 0562,São Paulo,Varejo,2023-06-20
+563,Cliente 0563,São Paulo,Corporativo,2023-10-09
+564,Cliente 0564,SP,Fidelidade,2024-09-30
+565,Cliente 0565,sp ,Fidelidade,2024-10-30
+566,Cliente 0566,SP,Fidelidade,2024-10-08
+567,Cliente 0567,PA,Fidelidade,2023-08-10
+568,Cliente 0568,SP,Varejo,2024-08-13
+569,Cliente 0569,sp ,Varejo,2024-10-17
+570,Cliente 0570,PE,Varejo,2024-11-15
+571,Cliente 0571,PR,Varejo,2023-01-15
+572,Cliente 0572,BA,Corporativo,2024-06-05
+573,Cliente 0573,Paraná,Varejo,2024-11-28
+574,Cliente 0574,GO,Fidelidade,2024-06-19
+575,Cliente 0575,Paraná,Corporativo,2023-06-13
+576,Cliente 0576,Minas Gerais,Varejo,2024-06-17
+577,Cliente 0577,RS,Corporativo,2023-03-15
+578,Cliente 0578,MG,Fidelidade,2023-12-03
+579,Cliente 0579,rj,Corporativo,2024-03-14
+580,Cliente 0580,MG,Varejo,2023-11-16
+581,Cliente 0581,São Paulo,Varejo,2024-05-04
+582,Cliente 0582,PE,Varejo,2023-06-18
+583,Cliente 0583,SÃO PAULO,Varejo,2024-02-29
+584,Cliente 0584,sp ,Varejo,2024-03-27
+585,Cliente 0585,SÃO PAULO,Corporativo,2024-03-19
+586,Cliente 0586,DF,Fidelidade,2023-07-22
+587,Cliente 0587,RJ,Varejo,2023-08-02
+588,Cliente 0588,RS,Varejo,2023-06-30
+589,Cliente 0589,DF,Varejo,2023-11-20
+590,Cliente 0590,SP,Varejo,2024-02-15
+591,Cliente 0591,BA,Corporativo,2023-09-11
+592,Cliente 0592,RJ,Varejo,2023-10-14
+593,Cliente 0593,São Paulo,Varejo,2023-07-20
+594,Cliente 0594,RS,Fidelidade,2023-06-03
+595,Cliente 0595,GO,Varejo,2024-04-05
+596,Cliente 0596,RJ,Varejo,2024-07-25
+597,Cliente 0597,PR,Fidelidade,2023-07-23
+598,Cliente 0598,RJ,Fidelidade,2024-08-25
+599,Cliente 0599,PR,,2024-02-04
+600,Cliente 0600,Paraná,Fidelidade,2023-04-28
+601,Cliente 0601,Paraná,Varejo,2023-09-14
+602,Cliente 0602,Paraná,Fidelidade,2023-01-06
+603,Cliente 0603,sp ,Corporativo,2023-01-28
+604,Cliente 0604,RS,Fidelidade,2023-08-24
+605,Cliente 0605,RS,,2023-11-15
+606,Cliente 0606,RS,Fidelidade,2024-07-12
+607,Cliente 0607,SP,Corporativo,2023-04-05
+608,Cliente 0608,MG,Varejo,2024-08-10
+609,Cliente 0609,Rio de Janeiro,Fidelidade,2023-06-14
+610,Cliente 0610,SP,Varejo,2023-04-07
+611,Cliente 0611,São Paulo,Fidelidade,2024-05-04
+612,Cliente 0612,MG,Fidelidade,2024-06-26
+613,Cliente 0613,BA,,2024-02-28
+614,Cliente 0614,SÃO PAULO,,2023-03-22
+615,Cliente 0615,PE,Varejo,2023-03-22
+616,Cliente 0616,Minas Gerais,Fidelidade,2023-10-01
+617,Cliente 0617,BA,Fidelidade,2023-11-12
+618,Cliente 0618,MG,Varejo,2024-11-30
+619,Cliente 0619, mg,Varejo,2023-07-20
+620,Cliente 0620,Paraná,Varejo,2023-05-15
+621,Cliente 0621,AM,Fidelidade,2024-10-24
+622,Cliente 0622, mg,Varejo,2023-04-18
+623,Cliente 0623,Minas Gerais,,2023-01-19
+624,Cliente 0624,PR,Varejo,2023-10-23
+625,Cliente 0625,BA,,2023-10-08
+626,Cliente 0626,SP,Varejo,2024-03-09
+627,Cliente 0627,Minas Gerais,Fidelidade,2024-09-06
+628,Cliente 0628, mg,Varejo,2024-10-15
+629,Cliente 0629,AM,Fidelidade,2023-07-22
+630,Cliente 0630, mg,Corporativo,2024-11-17
+631,Cliente 0631,MG,Corporativo,2024-03-18
+632,Cliente 0632,PA,Corporativo,2023-02-18
+633,Cliente 0633,MG,Varejo,2024-10-18
+634,Cliente 0634,São Paulo,Varejo,2023-04-07
+635,Cliente 0635,São Paulo,Varejo,2024-02-17
+636,Cliente 0636,SP,Varejo,2024-07-07
+637,Cliente 0637,SP,Fidelidade,2023-06-24
+638,Cliente 0638,MG,Fidelidade,2023-07-09
+639,Cliente 0639,BA,Fidelidade,2023-11-30
+640,Cliente 0640,BA,Corporativo,2024-09-11
+641,Cliente 0641,SP,Fidelidade,2023-06-06
+642,Cliente 0642,PR,Corporativo,2024-04-09
+643,Cliente 0643,sp ,Varejo,2023-11-13
+644,Cliente 0644,AM,Varejo,2023-03-20
+645,Cliente 0645,São Paulo,Fidelidade,2024-05-12
+646,Cliente 0646,Paraná,Corporativo,2024-08-05
+647,Cliente 0647,RJ,Varejo,2024-02-07
+648,Cliente 0648,Paraná,Varejo,2023-05-04
+649,Cliente 0649,Rio de Janeiro,Fidelidade,2023-04-20
+650,Cliente 0650,BA,Varejo,2023-10-24
+651,Cliente 0651,SÃO PAULO,Varejo,2023-12-21
+652,Cliente 0652,GO,Corporativo,2024-01-22
+653,Cliente 0653, mg,Fidelidade,2023-06-20
+654,Cliente 0654,BA,Varejo,2023-12-17
+655,Cliente 0655,DF,Corporativo,2023-07-26
+656,Cliente 0656,PA,Varejo,2024-04-25
+657,Cliente 0657,São Paulo,Corporativo,2024-07-11
+658,Cliente 0658,RJ,Varejo,2024-04-01
+659,Cliente 0659,SÃO PAULO,Fidelidade,2023-01-01
+660,Cliente 0660,SÃO PAULO,Varejo,2024-11-25
+661,Cliente 0661,PR,Varejo,2023-01-17
+662,Cliente 0662,PA,Corporativo,2024-11-30
+663,Cliente 0663,PA,Varejo,2023-01-23
+664,Cliente 0664,Minas Gerais,Varejo,2023-12-28
+665,Cliente 0665,Paraná,Varejo,2023-03-16
+666,Cliente 0666,DF,Fidelidade,2023-03-08
+667,Cliente 0667,AM,Corporativo,2024-04-23
+668,Cliente 0668,São Paulo,,2024-05-24
+669,Cliente 0669,Minas Gerais,Varejo,2023-03-24
+670,Cliente 0670,DF,Varejo,2024-11-14
+671,Cliente 0671,RJ,Varejo,2023-08-13
+672,Cliente 0672,MG,Fidelidade,2023-08-11
+673,Cliente 0673,PA,,2023-07-27
+674,Cliente 0674,PA,Fidelidade,2023-11-19
+675,Cliente 0675,GO,Fidelidade,2023-05-05
+676,Cliente 0676,PE,Varejo,2023-10-25
+677,Cliente 0677,SÃO PAULO,Corporativo,2023-05-27
+678,Cliente 0678,RJ,Varejo,2023-02-05
+679,Cliente 0679,Minas Gerais,Varejo,2023-09-16
+680,Cliente 0680,PR,Varejo,2024-04-15
+681,Cliente 0681, mg,Varejo,2024-06-18
+682,Cliente 0682,Paraná,Varejo,2023-09-05
+683,Cliente 0683,Rio de Janeiro,Varejo,2023-08-15
+684,Cliente 0684,BA,Varejo,2024-07-05
+685,Cliente 0685,RJ,Fidelidade,2024-04-21
+686,Cliente 0686,RJ,Varejo,2024-08-05
+687,Cliente 0687,sp ,Varejo,2024-09-26
+688,Cliente 0688,São Paulo,,2024-07-28
+689,Cliente 0689,DF,Fidelidade,2024-10-17
+690,Cliente 0690,MG,Varejo,2023-10-19
+691,Cliente 0691,São Paulo,Varejo,2023-10-04
+692,Cliente 0692,BA,Corporativo,2023-08-14
+693,Cliente 0693,PR,Varejo,2023-06-14
+694,Cliente 0694,SP,Varejo,2024-06-08
+695,Cliente 0695,RJ,Corporativo,2024-05-15
+696,Cliente 0696,São Paulo,Varejo,2024-07-14
+697,Cliente 0697,RS,Fidelidade,2023-04-28
+698,Cliente 0698,SÃO PAULO,Fidelidade,2023-12-10
+699,Cliente 0699,SP,Fidelidade,2023-06-05
+700,Cliente 0700,SP,Varejo,2024-09-17
+701,Cliente 0701,PR,Varejo,2023-07-07
+702,Cliente 0702,SP,Varejo,2023-04-11
+703,Cliente 0703,DF,Varejo,2024-02-03
+704,Cliente 0704,sp ,Corporativo,2024-09-07
+705,Cliente 0705,PR,Varejo,2024-10-03
+706,Cliente 0706,MG,Fidelidade,2023-03-09
+707,Cliente 0707,MG,Fidelidade,2023-08-17
+708,Cliente 0708,SP,Fidelidade,2023-04-18
+709,Cliente 0709,PE,Varejo,2023-08-04
+710,Cliente 0710,GO,Varejo,2024-01-09
+711,Cliente 0711,SP,,2023-07-16
+712,Cliente 0712,São Paulo,Fidelidade,2023-02-17
+713,Cliente 0713,GO,Corporativo,2023-12-24
+714,Cliente 0714,Minas Gerais,Corporativo,2023-02-06
+715,Cliente 0715,sp ,Fidelidade,2023-06-08
+716,Cliente 0716,São Paulo,Varejo,2023-01-01
+717,Cliente 0717,RS,Fidelidade,2023-03-02
+718,Cliente 0718,BA,Varejo,2023-11-02
+719,Cliente 0719,PR,Fidelidade,2024-08-18
+720,Cliente 0720,AM,,2024-06-26
+721,Cliente 0721, mg,Varejo,2023-03-11
+722,Cliente 0722,RJ,Varejo,2023-01-25
+723,Cliente 0723,MG,Varejo,2023-08-25
+724,Cliente 0724,rj,,2024-04-01
+725,Cliente 0725,São Paulo,Varejo,2024-06-06
+726,Cliente 0726,SP,Varejo,2024-07-30
+727,Cliente 0727,rj,Varejo,2023-08-28
+728,Cliente 0728,RS,Varejo,2023-04-28
+729,Cliente 0729,SP,Varejo,2023-01-19
+730,Cliente 0730,MG,Varejo,2023-04-13
+731,Cliente 0731,Paraná,Varejo,2023-02-15
+732,Cliente 0732,Paraná,Varejo,2024-08-25
+733,Cliente 0733,BA,Varejo,2023-07-07
+734,Cliente 0734,PE,Varejo,2024-07-30
+735,Cliente 0735,RS,Varejo,2024-01-23
+736,Cliente 0736,sp ,Fidelidade,2024-01-13
+737,Cliente 0737,MG,Varejo,2023-11-15
+738,Cliente 0738,PR,Varejo,2024-07-27
+739,Cliente 0739,SÃO PAULO,Varejo,2023-01-31
+740,Cliente 0740,SP,Varejo,2023-03-06
+741,Cliente 0741,São Paulo,Varejo,2023-10-24
+742,Cliente 0742,MG,Varejo,2023-10-04
+743,Cliente 0743,Rio de Janeiro,Corporativo,2024-01-17
+744,Cliente 0744,São Paulo,Varejo,2024-05-31
+745,Cliente 0745,PE,Varejo,2024-02-16
+746,Cliente 0746,AM,Varejo,2023-06-30
+747,Cliente 0747,São Paulo,Varejo,2023-08-18
+748,Cliente 0748,AM,Varejo,2024-06-10
+749,Cliente 0749,SP,Fidelidade,2023-05-22
+750,Cliente 0750,AM,Corporativo,2023-12-19
+751,Cliente 0751,AM,Varejo,2024-01-13
+752,Cliente 0752,SP,Varejo,2024-06-09
+753,Cliente 0753,BA,Varejo,2024-05-15
+754,Cliente 0754,PA,Varejo,2023-11-22
+755,Cliente 0755,GO,Fidelidade,2023-08-05
+756,Cliente 0756,PA,Varejo,2023-09-15
+757,Cliente 0757,PR,Varejo,2023-10-16
+758,Cliente 0758,SP,Corporativo,2023-06-03
+759,Cliente 0759,DF,Varejo,2024-03-13
+760,Cliente 0760,Paraná,Varejo,2023-05-26
+761,Cliente 0761,Paraná,Fidelidade,2024-03-30
+762,Cliente 0762,Rio de Janeiro,Varejo,2024-06-10
+763,Cliente 0763,PR,Varejo,2024-11-04
+764,Cliente 0764,sp ,Varejo,2023-03-25
+765,Cliente 0765,BA,Corporativo,2024-06-15
+766,Cliente 0766,SP,Varejo,2023-03-02
+767,Cliente 0767,BA,Varejo,2023-08-25
+768,Cliente 0768,DF,Varejo,2023-05-04
+769,Cliente 0769,MG,Varejo,2023-04-24
+770,Cliente 0770, mg,Fidelidade,2023-05-03
+771,Cliente 0771,RJ,Varejo,2023-01-31
+772,Cliente 0772,PA,Fidelidade,2024-07-30
+773,Cliente 0773,BA,Fidelidade,2023-02-12
+774,Cliente 0774,rj,Corporativo,2023-10-06
+775,Cliente 0775,São Paulo,Varejo,2024-05-04
+776,Cliente 0776,São Paulo,Corporativo,2024-11-24
+777,Cliente 0777,MG,Fidelidade,2024-08-20
+778,Cliente 0778,AM,Varejo,2023-04-07
+779,Cliente 0779,BA,Fidelidade,2024-11-22
+780,Cliente 0780,São Paulo,Corporativo,2024-04-02
+781,Cliente 0781,DF,Varejo,2023-05-06
+782,Cliente 0782,rj,Corporativo,2023-11-11
+783,Cliente 0783,DF,Varejo,2024-10-04
+784,Cliente 0784,SÃO PAULO,Fidelidade,2023-10-03
+785,Cliente 0785,Paraná,,2023-05-09
+786,Cliente 0786,AM,Varejo,2024-09-04
+787,Cliente 0787,SÃO PAULO,Corporativo,2024-10-29
+788,Cliente 0788,RS,Varejo,2024-11-13
+789,Cliente 0789,PA,Fidelidade,2024-10-30
+790,Cliente 0790,sp ,Fidelidade,2024-09-03
+791,Cliente 0791,SP,Varejo,2023-11-15
+792,Cliente 0792,RS,Varejo,2023-05-15
+793,Cliente 0793,RJ,Varejo,2024-03-08
+794,Cliente 0794,SP,Varejo,2023-06-04
+795,Cliente 0795,MG,Varejo,2023-11-28
+796,Cliente 0796,BA,Varejo,2024-04-04
+797,Cliente 0797,RJ,Varejo,2024-10-24
+798,Cliente 0798,RJ,Varejo,2023-07-22
+799,Cliente 0799,DF,Fidelidade,2023-06-26
+800,Cliente 0800,Minas Gerais,Fidelidade,2024-05-29

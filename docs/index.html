@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>EcoVarejo Analytics — Painel ETL + BI</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/chart.js@4/dist/chart.umd.min.js" defer></script>
+  <script src="js/app.js" defer></script>
+</head>
+<body>
+  <header class="topbar">
+    <div>
+      <h1>EcoVarejo Analytics</h1>
+      <p class="subtitle">Analytics Dashboard — Painel interativo para visualização e acompanhamento estratégico do desempenho anual de vendas.</p>
+    </div>
+    <div class="meta-badge" id="updated-at">Carregando base...</div>
+  </header>
+
+  <main class="container">
+    <section class="filters-bar" aria-label="Filtros do painel">
+      <label class="filter-group">
+        <span>Ano</span>
+        <select id="filter-ano"><option value="Todos">Todos</option></select>
+      </label>
+      <label class="filter-group">
+        <span>Região</span>
+        <select id="filter-regiao"><option value="Todos">Todas</option></select>
+      </label>
+      <label class="filter-group">
+        <span>Categoria</span>
+        <select id="filter-categoria"><option value="Todos">Todas</option></select>
+      </label>
+      <button id="btn-reset" class="btn-reset" type="button">Limpar filtros</button>
+    </section>
+
+    <section class="kpi-grid">
+      <article class="kpi-card">
+        <span class="kpi-label">Faturamento Líquido</span>
+        <strong class="kpi-value" id="kpi-receita">—</strong>
+        <span class="kpi-note" id="kpi-pedidos">Pedidos concluídos: —</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Lucro &amp; Margem</span>
+        <strong class="kpi-value" id="kpi-lucro">—</strong>
+        <span class="kpi-note" id="kpi-margem">Margem líquida: —</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Ticket Médio</span>
+        <strong class="kpi-value" id="kpi-ticket">—</strong>
+        <span class="kpi-note" id="kpi-devolucao">Taxa de devolução: —</span>
+      </article>
+      <article class="kpi-card">
+        <span class="kpi-label">Satisfação &amp; Entrega</span>
+        <strong class="kpi-value" id="kpi-avaliacao">—</strong>
+        <span class="kpi-note" id="kpi-prazo">Prazo médio: —</span>
+      </article>
+    </section>
+
+    <section class="charts-grid">
+      <article class="panel span-2">
+        <h2>Evolução Mensal (Faturamento vs. Lucro)</h2>
+        <div class="chart-wrapper"><canvas id="chart-mensal"></canvas></div>
+      </article>
+
+      <article class="panel">
+        <h2>Status dos Pedidos</h2>
+        <div class="chart-wrapper"><canvas id="chart-status"></canvas></div>
+      </article>
+
+      <article class="panel">
+        <h2>Faturamento por Categoria</h2>
+        <div class="chart-wrapper"><canvas id="chart-categoria"></canvas></div>
+      </article>
+
+      <article class="panel">
+        <h2>Faturamento por Região</h2>
+        <div class="chart-wrapper"><canvas id="chart-regiao"></canvas></div>
+      </article>
+
+      <article class="panel">
+        <h2>Mix por Canal de Venda</h2>
+        <div class="chart-wrapper"><canvas id="chart-canal"></canvas></div>
+      </article>
+    </section>
+
+    <section class="panel table-panel">
+      <h2>Top 10 Produtos por Faturamento</h2>
+      <div class="table-scroll">
+        <table>
+          <thead>
+            <tr>
+              <th>Produto</th>
+              <th>Categoria</th>
+              <th class="num">Pedidos</th>
+              <th class="num">Faturamento</th>
+              <th class="num">Lucro</th>
+              <th class="num">Margem</th>
+            </tr>
+          </thead>
+          <tbody id="tabela-produtos"></tbody>
+        </table>
+      </div>
+    </section>
+
+    <section class="audit-strip" aria-label="Auditoria do pipeline Pandas">
+      <h2>Auditoria de Qualidade de Dados (ETL em Pandas)</h2>
+      <div class="audit-grid" id="audit-grid"></div>
+    </section>
+
+    <div id="error-banner" class="error-banner" hidden></div>
+  </main>
+
+  <footer class="footer">
+    Dados 100% fictícios gerados via Python/NumPy para fins de portfólio.
+  </footer>
+</body>
+</html>
