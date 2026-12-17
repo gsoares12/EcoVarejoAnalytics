@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # EcoVarejo Analytics — Pipeline ETL em Pandas + Dashboard Web
 
 Projeto prático ponta a ponta de análise de dados de um e-commerce omnichannel fictício brasileiro. O **Python/Pandas** executa todo o tratamento, limpeza, cruzamento relacional e agregação dos dados (ETL), exportando um cubo JSON leve consumido por um painel interativo em **HTML, CSS e JavaScript puro** (pronto para rodar em `localhost` ou no **GitHub Pages**).
@@ -106,3 +107,7 @@ python src/etl_pandas.py
 
 ---
 *Projeto demonstrativo com dados 100% fictícios gerados via Python/NumPy.*
+=======
+# EcoVarejoAnalytics
+Analytics Dashboard — Painel interativo para visualização e acompanhamento estratégico do desempenho anual de vendas.
+>>>>>>> aec374294aff084843d434ca26e271d7b0c5bcb1
